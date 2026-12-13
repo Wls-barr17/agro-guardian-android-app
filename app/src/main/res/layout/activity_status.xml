@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_black"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Estado del Sistema"
+                    android:textColor="@color/text_primary"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+                <TextView
+                    android:id="@+id/tvUpdated"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="10sp" />
+            </LinearLayout>
+            <LinearLayout style="@style/Card" android:layout_marginTop="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                    <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_marginEnd="8dp" android:importantForAccessibility="no" android:src="@drawable/ic_usb" app:tint="@color/text_secondary" />
+                    <TextView style="@style/CardTitle" android:text="Receptor FPV (USB-OTG)" />
+                    <TextView android:id="@+id/tvUsbBadge" style="@style/StatusBadge" android:text="● —" android:textColor="@color/pending_orange" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <TextView style="@style/InfoLabel" android:text="Dispositivo" />
+                    <TextView android:id="@+id/tvUsbDevice" style="@style/InfoValue" android:text="—" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <TextView style="@style/InfoLabel" android:text="Resolución · formato" />
+                    <TextView android:id="@+id/tvUsbFormat" style="@style/InfoValue" android:text="—" />
+                </LinearLayout>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="El vídeo analógico de 5.8 GHz no transporta telemetría (batería, altitud, GPS)."
+                    android:textColor="@color/text_muted"
+                    android:textSize="11sp" />
+            </LinearLayout>
+            <LinearLayout style="@style/Card" android:layout_marginTop="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                    <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_marginEnd="8dp" android:importantForAccessibility="no" android:src="@drawable/ic_computer" app:tint="@color/text_secondary" />
+                    <TextView style="@style/CardTitle" android:text="Analizador IA (PC)" />
+                    <TextView android:id="@+id/tvAnalyzerBadge" style="@style/StatusBadge" android:text="● —" android:textColor="@color/pending_orange" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <TextView style="@style/InfoLabel" android:text="Dirección" />
+                    <TextView android:id="@+id/tvAnalyzerAddress" style="@style/InfoValue" android:text="—" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <TextView style="@style/InfoLabel" android:text="Cifrado" />
+                    <TextView android:id="@+id/tvAnalyzerTls" style="@style/InfoValue" android:text="—" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <TextView style="@style/InfoLabel" android:text="Modelo" />
+                    <TextView android:id="@+id/tvAnalyzerModel" style="@style/InfoValue" android:text="—" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <TextView style="@style/InfoLabel" android:text="FPS servidor · inferencia" />
+                    <TextView android:id="@+id/tvAnalyzerPerf" style="@style/InfoValue" android:text="—" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <TextView style="@style/InfoLabel" android:text="Latencia (ida y vuelta)" />
+                    <TextView android:id="@+id/tvAnalyzerLatency" style="@style/InfoValue" android:text="—" />
+                </LinearLayout>
+                <TextView
+                    android:id="@+id/tvAnalyzerMessage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textColor="@color/text_muted"
+                    android:textSize="11sp"
+                    android:visibility="gone" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+                    <Button android:id="@+id/btnTestAnalyzer" style="@style/SecondaryButton" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_marginEnd="5dp" android:text="Probar conexión" android:textSize="13sp" />
+                    <Button android:id="@+id/btnConfigure" style="@style/SecondaryButton" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_marginStart="5dp" android:text="Configurar" android:textColor="@color/accent_green" android:textSize="13sp" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout style="@style/Card" android:layout_marginTop="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                    <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_marginEnd="8dp" android:importantForAccessibility="no" android:src="@drawable/ic_drone" app:tint="@color/text_secondary" />
+                    <TextView style="@style/CardTitle" android:text="Vuelo" />
+                    <TextView android:id="@+id/tvFlightBadge" style="@style/StatusBadge" android:text="● —" android:textColor="@color/pending_orange" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <TextView style="@style/InfoLabel" android:text="Código" />
+                    <TextView android:id="@+id/tvFlightCode" style="@style/InfoValue" android:text="—" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <TextView style="@style/InfoLabel" android:text="Duración" />
+                    <TextView android:id="@+id/tvFlightDuration" style="@style/InfoValue" android:text="—" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <TextView style="@style/InfoLabel" android:text="Alertas en el vuelo" />
+                    <TextView android:id="@+id/tvFlightAlerts" style="@style/InfoValue" android:text="—" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <TextView style="@style/InfoLabel" android:text="En cámara (bovinos · personas · vehículos)" />
+                    <TextView android:id="@+id/tvFlightCounts" style="@style/InfoValue" android:text="—" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout style="@style/Card" android:layout_marginTop="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                    <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_marginEnd="8dp" android:importantForAccessibility="no" android:src="@drawable/ic_shield" app:tint="@color/text_secondary" />
+                    <TextView style="@style/CardTitle" android:text="Almacenamiento seguro" />
+                    <TextView android:id="@+id/tvStorageBadge" style="@style/StatusBadge" android:text="● —" android:textColor="@color/pending_orange" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <TextView style="@style/InfoLabel" android:text="Base de datos" />
+                    <TextView android:id="@+id/tvStorageCipher" style="@style/InfoValue" android:text="—" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <TextView style="@style/InfoLabel" android:text="Clave" />
+                    <TextView android:id="@+id/tvStorageKey" style="@style/InfoValue" android:text="—" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <TextView style="@style/InfoLabel" android:text="Eventos · vuelos · reportes" />
+                    <TextView android:id="@+id/tvStorageCounts" style="@style/InfoValue" android:text="—" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <TextView style="@style/InfoLabel" android:text="Tamaño en disco" />
+                    <TextView android:id="@+id/tvStorageSize" style="@style/InfoValue" android:text="—" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <include layout="@layout/view_bottom_navigation" />
+</LinearLayout>

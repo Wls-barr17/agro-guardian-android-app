@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <TextView
+                android:id="@+id/tvSeverity"
+                style="@style/StatusBadge"
+                android:background="@drawable/bg_status_alert"
+                android:paddingStart="8dp"
+                android:paddingTop="4dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="4dp"
+                android:textColor="@color/alert_red" />
+            <TextView
+                android:id="@+id/tvReview"
+                style="@style/StatusBadge"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_status_pending"
+                android:paddingStart="8dp"
+                android:paddingTop="4dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="4dp"
+                android:textColor="@color/pending_orange" />
+            <TextView
+                android:id="@+id/tvDemo"
+                style="@style/StatusBadge"
+                android:layout_marginStart="8dp"
+                android:text="DEMO"
+                android:textColor="@color/text_muted"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="@color/text_primary"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp" />
+
+        <ImageView
+            android:id="@+id/ivSnapshot"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="14dp"
+            android:adjustViewBounds="true"
+            android:background="@drawable/bg_monitor_preview"
+            android:contentDescription="Captura de la detección"
+            android:scaleType="fitCenter"
+            android:visibility="gone" />
+
+        <LinearLayout
+            style="@style/Card"
+            android:layout_marginTop="14dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <TextView style="@style/InfoLabel" android:text="Fecha" />
+                <TextView android:id="@+id/tvDate" style="@style/InfoValue" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                <TextView style="@style/InfoLabel" android:text="Categoría · clase" />
+                <TextView android:id="@+id/tvCategory" style="@style/InfoValue" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                <TextView style="@style/InfoLabel" android:text="Confianza" />
+                <TextView android:id="@+id/tvConfidence" style="@style/InfoValue" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                <TextView style="@style/InfoLabel" android:text="Cantidad" />
+                <TextView android:id="@+id/tvCount" style="@style/InfoValue" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                <TextView style="@style/InfoLabel" android:text="Coordenadas" />
+                <TextView android:id="@+id/tvCoordinates" style="@style/InfoValue" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                <TextView style="@style/InfoLabel" android:text="Origen" />
+                <TextView android:id="@+id/tvSource" style="@style/InfoValue" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/btnDismiss"
+                style="@style/SecondaryButton"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:text="Falso positivo" />
+            <Button
+                android:id="@+id/btnReviewed"
+                style="@style/PrimaryButton"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:text="Marcar revisado" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/btnDelete"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="Eliminar evento"
+            android:textColor="@color/alert_red"
+            android:textSize="13sp" />
+    </LinearLayout>
+</ScrollView>

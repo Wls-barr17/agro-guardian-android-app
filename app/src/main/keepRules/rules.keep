@@ -1,0 +1,9 @@
+# R8 keep rules for Agro Guardian.
+
+# SQLCipher resolves Java classes from native code (JNI).
+-keep class net.zetetic.database.** { *; }
+
+# The UVC camera library calls back into these Java classes from native code.
+-keep class com.serenegiant.usb.** { *; }
+-dontwarn com.serenegiant.**
+-dontwarn com.elvishew.xlog.**

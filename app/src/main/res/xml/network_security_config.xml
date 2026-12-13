@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Cleartext HTTP is allowed only because the analyzer may run without TLS on a trusted home
+  network, and Android cannot scope this setting to private IP ranges. The app itself refuses any
+  address that is not a private/LAN IP (LanAddressValidator) and warns when HTTP is chosen.
+  With HTTPS, trust comes from the pinned certificate fingerprint, not from user-installed CAs.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

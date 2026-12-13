@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Filter chip: green pill when checked, outlined card otherwise. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/bg_chip_selected" android:state_checked="true" />
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/card_background" />
+            <stroke android:width="1dp" android:color="@color/border_subtle" />
+            <corners android:radius="24dp" />
+            <padding android:left="12dp" android:right="12dp" />
+        </shape>
+    </item>
+</selector>

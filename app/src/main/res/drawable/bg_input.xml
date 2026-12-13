@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Cuando el campo está enfocado -->
+    <item android:state_focused="true">
+
+        <shape android:shape="rectangle">
+
+            <solid android:color="@color/card_background" />
+
+            <stroke
+                android:width="1.5dp"
+                android:color="@color/accent_green" />
+
+            <corners android:radius="12dp" />
+
+            <padding
+                android:left="14dp"
+                android:top="0dp"
+                android:right="14dp"
+                android:bottom="0dp" />
+
+        </shape>
+
+    </item>
+
+    <!-- Estado normal -->
+    <item>
+
+        <shape android:shape="rectangle">
+
+            <solid android:color="@color/card_background" />
+
+            <stroke
+                android:width="1dp"
+                android:color="@color/border_subtle" />
+
+            <corners android:radius="12dp" />
+
+            <padding
+                android:left="14dp"
+                android:top="0dp"
+                android:right="14dp"
+                android:bottom="0dp" />
+
+        </shape>
+
+    </item>
+
+</selector>

@@ -1,0 +1,32 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# IDE (user-specific)
+/.idea/
+
+# Build outputs
+*.apk
+*.aab
+
+# Analyzer bridge (Python)
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Never commit the bridge's private TLS key or model weights
+analyzer-bridge/certs/
+*.pt
+*.onnx

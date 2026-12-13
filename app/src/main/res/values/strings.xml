@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Agro Guardian</string>
+    <string name="app_subtitle">Monitoreo ganadero FPV con IA</string>
+    <string name="menu">Menú</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_video">Vídeo</string>
+    <string name="nav_alerts">Alertas</string>
+    <string name="nav_status">Estado</string>
+    <string name="nav_reports">Reportes</string>
+    <string name="local_only">Datos locales cifrados · Sin internet requerido</string>
+</resources>

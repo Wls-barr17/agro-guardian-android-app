@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="screen_padding">16dp</dimen>
+
+    <dimen name="header_height">52dp</dimen>
+
+    <dimen name="metric_card_height">112dp</dimen>
+    <dimen name="event_card_height">64dp</dimen>
+
+    <dimen name="card_padding">12dp</dimen>
+    <dimen name="card_radius">11dp</dimen>
+
+    <dimen name="bottom_nav_height">68dp</dimen>
+
+</resources>
